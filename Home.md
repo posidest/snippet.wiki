@@ -12,10 +12,10 @@ Snipper is a Tumblr clone geared towards artists and designers.
     - Likes
     - Follows
    
-### [User Stories and Acceptance Criteria](/users)
+### [User Stories and Acceptance Criteria](https://github.com/posidest/-authenticate-me/wiki/User-Stories-and-Acceptance-Criteria)
 * List of user stories for each feature and their respective acceptance criteria.
 
-### Database Schema[Database Schema](/schema)
+### [Database Schema](https://github.com/posidest/-authenticate-me/wiki/Database-Schema)
 
 
 
