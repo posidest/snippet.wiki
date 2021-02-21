@@ -1,6 +1,6 @@
-## Welcome to the Snipper wiki!
+## Welcome to the Snippet wiki!
 
-Snipper is a Tumblr clone geared towards artists and designers. 
+Snippet is a Tumblr clone geared towards artists and designers. 
 
 ### Feature List
 * Features for the minimum viable product include:
